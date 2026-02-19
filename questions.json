@@ -1,0 +1,172 @@
+{
+  "heading": "G8Even, Odd, Prime And Composite Numbers, Coprime And Twin Prime",
+  "topics": [
+    {
+      "heading": "Even, Odd, Prime And Composite Numbers, Coprime And Twin Prime",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which of the following pairs of numbers is coprime?"
+    ],
+    "options": [
+      { "text": "18 and 24" },
+      { "text": "16 and 28" },
+      { "text": "21 and 22" },
+      { "text": "14 and 35" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Which of the following is a pair of twin primes?"
+    ],
+    "options": [
+      { "text": "(15, 17)" },
+      { "text": "(17, 19)" },
+      { "text": "(19, 23)" },
+      { "text": "(21, 23)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which of the following numbers is composite?"
+    ],
+    "options": [
+      { "text": "31" },
+      { "text": "37" },
+      { "text": "39" },
+      { "text": "41" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Which condition must be satisfied for two numbers to be twin primes?"
+    ],
+    "options": [
+      { "text": "Both numbers must be even" },
+      { "text": "Both numbers must be odd" },
+      { "text": "Both numbers must be prime and differ by 2" },
+      { "text": "Both numbers must be consecutive" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "The sum of three odd numbers is always odd."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Every even number greater than 2 is composite."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "A number having exactly two factors is a composite number."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "(3, 7) is a pair of twin primes."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "All prime numbers except 2 are odd."
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "List the composite numbers between 40 and 50.<br>______,______,______,______,______,______"
+    ],
+    "input": ["","","","","",""],
+    "answer": ["42", "44", "45", "46", "48", "49"],
+    "unorderedIndices": [0,1,2,3,4,5]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The prime numbers between 50 and 60 are<br>______,______"
+    ],
+    "input": ["",""],
+    "answer": ["53", "59"],
+    "unorderedIndices": [0,1]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The prime numbers between 90 and 100 are ______"
+    ],
+    "input": [""],
+    "answer": ["97"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "35 is not a prime number, yet it is the product(×) of two primes.<br> Find the two primes that multiply to give 35. <br>35 = ______ × ______"
+    ],
+    "input": ["",""],
+    "answer": ["5","7"],
+    "unorderedIndices": [0,1]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "77 is not a prime number, yet it is the product(×) of two primes.<br> Find the two primes that multiply to give 77. <br>77 = ______ × ______"
+    ],
+    "input": ["",""],
+    "answer": ["7","11"],
+    "unorderedIndices": [0,1]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "10 is not a prime number, yet it is the product(×) of two primes.<br> Find the two primes that multiply to give 10. <br>10 = ______ × ______"
+    ],
+    "input": ["",""],
+    "answer": ["2","5"],
+    "unorderedIndices": [0,1]
+  }
+]
+
+
+    }
+  ]
+}
